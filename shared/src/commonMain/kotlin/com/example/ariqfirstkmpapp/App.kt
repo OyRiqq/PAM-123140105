@@ -40,7 +40,6 @@ fun App() {
                 Text(if (showContent) "Nice" else "Klik Aja")
             }
 
-            // Bagian ini hanya muncul setelah tombol dipencet
             AnimatedVisibility(showContent) {
                 val greeting = remember { Greeting().greet() }
                 Column(
