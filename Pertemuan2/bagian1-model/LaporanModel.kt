@@ -11,7 +11,6 @@ sealed class StatusLaporan {
     data class Diproses(val petugas: String) : StatusLaporan()
     data class Selesai(val catatan: String) : StatusLaporan()
     data class Ditolak(val alasan: String) : StatusLaporan()
-    ```[cite: 12, 59]
 }
 
 fun StatusLaporan.label(): String = when (this) {
@@ -19,7 +18,6 @@ fun StatusLaporan.label(): String = when (this) {
     is StatusLaporan.Diproses -> "Ditangani $petugas"
     is StatusLaporan.Selesai -> "Selesai: $catatan"
     is StatusLaporan.Ditolak -> "Ditolak: $alasan"
-        ```[cite: 14, 59]
 }
 
 fun Laporan.ringkas(): String = "#$id $judul, $lokasi"
